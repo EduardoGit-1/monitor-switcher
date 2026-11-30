@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "monitor-switcher"
+version = "0.1.0"
+description = "Toggle monitor inputs over DDC/CI using monitorcontrol"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["monitorcontrol>=3.0"]
+
+[project.scripts]
+monitor-switcher = "monitor_switcher.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
